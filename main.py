@@ -6,7 +6,7 @@ self.weight = weight
 
 # Method to display orange details
 def display(self):
-print(&quot;Orange Color:&quot;, self.color)
+print("Orange Color:";, self.color)
 print(&quot;Orange Weight:&quot;, self.weight, &quot;grams&quot;)
 
 class Basket:
